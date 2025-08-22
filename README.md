@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Deep Health - Aplicación de Análisis de Datos Médicos
 
 ![Logo](icons/logo_login.png)
@@ -42,3 +43,6 @@
 - **Estilos**: CSS personalizado para interfaz moderna.
 
 ---
+=======
+# Deep-Health
+>>>>>>> 91ea308659dbcb65cabc4ab980e55575ab0f7ba1
