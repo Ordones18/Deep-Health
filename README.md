@@ -33,7 +33,12 @@ Deep-Health/
 
 ## Capturas de pantalla
 
-[Agregar captura aquí]
+<img width="313" height="498" alt="image" src="https://github.com/user-attachments/assets/2d376946-ae30-47b8-b258-239dc9dff3bf" />
+<img width="594" height="310" alt="image" src="https://github.com/user-attachments/assets/a8e872bc-0bad-4330-866c-2630e2589e82" />
+<img width="591" height="313" alt="image" src="https://github.com/user-attachments/assets/f9e55dcd-9b90-4a4e-9201-259dd5aa74aa" />
+
+
+
 
 ## Instalación y ejecución local
 
