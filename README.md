@@ -1,48 +1,67 @@
-<<<<<<< HEAD
-# Deep Health - Aplicación de Análisis de Datos Médicos
-
-![Logo](icons/logo_login.png)
-
-**Deep Health** es una aplicación desktop diseñada para profesionales de la salud, facilitando la gestión, análisis y visualización de datos médicos. Desarrollada con Python y PyQt6, integra herramientas avanzadas para el procesamiento de datos clínicos, ofreciendo una interfaz intuitiva y funcionalidades especializadas.
-
----
-
-## Características Principales
-
-### 🔐 Autenticación Segura
-- Registro e inicio de sesión de usuarios con almacenamiento en archivo Excel.
-- Protección contra intentos fallidos (máximo 3 intentos).
-
-### 📊 Gestión de Datos
-- **Carga de datos**: Soporte para archivos Excel (.xlsx, .xls) y CSV.
-- **Edición flexible**: Añadir, modificar o eliminar registros médicos.
-- **Búsqueda y reemplazo**: Herramienta para localizar y actualizar datos en masa.
-- **Exportación**: Guardar resultados en formato Excel o CSV.
-
-### 🩺 Análisis Automático
-- **Datos demográficos**: Distribución por género, rango de edades y estadísticas básicas.
-- **Signos vitales**: Interpretación automática de:
-  - Saturación de oxígeno.
-  - Presión arterial (clasificación por etapas).
-  - Frecuencia cardíaca (pulso).
-  - Temperatura corporal (detección de fiebre).
-  - Índice de Masa Corporal (IMC) con categorización.
-
-### 📈 Visualización Avanzada
-- Gráficos personalizados:
-  - Presión arterial (sistólica vs. diastólica).
-  - Histogramas y boxplots para IMC, temperatura y pulso.
-  - Líneas de referencia médicas integradas (ej. SpO2 < 95% como anormal).
-- Personalización de ejes y tipos de gráficos (líneas, barras, dispersión).
-
-### 🛠️ Tecnologías Utilizadas
-- **Lenguaje**: Python
-- **Interfaz gráfica**: PyQt6
-- **Análisis de datos**: Pandas, NumPy
-- **Visualización**: Matplotlib, Seaborn
-- **Estilos**: CSS personalizado para interfaz moderna.
-
----
-=======
 # Deep-Health
->>>>>>> 91ea308659dbcb65cabc4ab980e55575ab0f7ba1
+
+Aplicación de escritorio para gestión, análisis y visualización de datos clínicos y de pacientes, desarrollada con **PyQt6** y **Matplotlib/Seaborn**. Permite cargar bases de datos tabulares, realizar análisis estadístico exploratorio, generar gráficos interactivos y administrar registros de usuarios.
+
+## Características principales
+
+- **Interfaz gráfica de escritorio (GUI):** Construida con **PyQt6** y hojas de estilo personalizadas (`Styles/style.css`, `Styles/analysis_style.css`), con sistema de inicio de sesión (`LoginWindow`).
+- **Análisis y visualización clínica:** Gráficos estadísticos integrados con **Matplotlib** (`QtAgg`) y **Seaborn** mediante `FigureCanvasQTAgg` y barra de navegación interactiva.
+- **Gestión de datos:** Carga, edición y búsqueda de registros en tablas (`QTableWidget`) con soporte para archivos Excel (`.xlsx`) mediante `Pandas`.
+- **Generador de datos sintéticos:** Script `crear_bases_de_datos.py` para generar registros de prueba reproducibles con `NumPy` y `Pandas`.
+
+## Stack tecnológico
+
+- **Lenguaje:** Python 3.9+
+- **Interfaz Gráfica:** PyQt6, QSS/CSS
+- **Datos y Visualización:** Pandas, NumPy, Matplotlib, Seaborn, OpenPyXL
+
+## Estructura del proyecto
+
+```text
+Deep-Health/
+├── data/
+│   └── users.xlsx              # Base de datos de usuarios
+├── icons/                      # Iconos de la interfaz gráfica
+├── Styles/                     # Hojas de estilo CSS/QSS
+│   ├── style.css
+│   └── analysis_style.css
+├── Aplicacion.py               # Punto de entrada principal de la aplicación
+├── pre_app.py                  # Versión previa / prototipo de la aplicación
+├── crear_bases_de_datos.py     # Generador de datasets sintéticos de prueba
+└── README.md
+```
+
+## Capturas de pantalla
+
+[Agregar captura aquí]
+
+## Instalación y ejecución local
+
+1. **Clonar el repositorio y acceder al directorio:**
+```bash
+git clone https://github.com/Ordones18/Deep-Health.git
+cd Deep-Health
+```
+
+2. **Crear y activar un entorno virtual:**
+```bash
+python -m venv .venv
+# En Windows (PowerShell):
+.\.venv\Scripts\Activate.ps1
+# En Linux / macOS:
+source .venv/bin/activate
+```
+
+3. **Instalar dependencias:**
+```bash
+pip install PyQt6 pandas numpy matplotlib seaborn openpyxl
+```
+
+4. **Ejecutar la aplicación:**
+```bash
+python Aplicacion.py
+```
+
+## Autor
+
+**Luis Gonzalo Ordoñez Yaguana** — Ciencia de Datos e IA (UNACH) | [LinkedIn](https://www.linkedin.com/in/luisordonez25) | [GitHub](https://github.com/Ordones18)
